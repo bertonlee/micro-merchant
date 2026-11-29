@@ -1,6 +1,4 @@
-# micro-merchant
-具体详情查看博客
-https://www.ccode.live/bertonlee/list
+
 ## 不同版本，不同分支。注意切换分支
 ### 分支说明
 #### ----------- >master  ----  最后的申请入驻
